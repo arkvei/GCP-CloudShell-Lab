@@ -1,0 +1,4 @@
+# Ignore Cloud Shell keys and sensitive files
+*.pem
+*.key
+*.log
